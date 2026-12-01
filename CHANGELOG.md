@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.1] - 2026-12-01
+
+### Removed
+
+- The Steamon League series `steamon` (13 trainers, their dialogue, loot tables, skins and advancements). The three team series remain.
+
+### Changed
+
+- The publish workflow now checks the three team series.
+
 ## [2.0.0] - 2026-11-19
 
 ### Added

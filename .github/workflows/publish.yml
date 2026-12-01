@@ -108,15 +108,8 @@ jobs:
               sys.exit(f"[FAIL] missing dialogs {missing_dialog[:10]} or advancements {missing_adv[:10]}")
           print(f"[ok] {len(mobs)} trainers, each with mob, team, dialog and defeat advancement")
 
-          # the league also has loot tables and one skin per trainer
-          league = {i for i in mobs if i.startswith("steamon_")}
-          loot, tex = ids(loot_dir, ".json"), ids(tex_dir, ".png")
-          if league - loot or league - tex:
-              sys.exit(f"[FAIL] league trainers without loot {sorted(league - loot)} or skin {sorted(league - tex)}")
-          print(f"[ok] {len(league)} league trainers with loot tables and skins")
-
           series_files = ids(series_dir, ".json")
-          expected = {"steamon", "steamos_spark", "steamos_relic", "steamos_might"}
+          expected = {"steamos_spark", "steamos_relic", "steamos_might"}
           if series_files != expected:
               sys.exit(f"[FAIL] series are {sorted(series_files)}, expected {sorted(expected)}")
 
