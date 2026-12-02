@@ -1,1 +1,3 @@
-$execute positioned $(x) $(y) $(z) positioned ~ ~1 ~ run function steamon_trainer:places/lanugo_territory_spawn
+execute store result score #rx st_tmp run data get storage steamoncore:last_placed half_x 0.6
+execute store result score #rz st_tmp run data get storage steamoncore:last_placed half_z 0.6
+$execute positioned $(x) $(interior_y) $(z) positioned ~ ~1 ~ run function steamon_trainer:places/lanugo_territory_spawn
