@@ -1,0 +1,1 @@
+function steamon_trainer:places/flare_camp_at with storage steamoncore:last_placed

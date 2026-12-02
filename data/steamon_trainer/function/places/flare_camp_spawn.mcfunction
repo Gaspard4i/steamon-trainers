@@ -1,0 +1,32 @@
+# Generated from the NPC sheet and trainer-ids.json: first fight of each NPC in each series.
+# Positions are a placeholder grid around the place center until the final layouts exist.
+rctmod trainer summon_persistent might_dr_mordecai_vane_01 ~-7 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_dr_mordecai_vane_01 ~-5 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_dr_mordecai_vane_01 ~-3 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent might_flare_grunt_ash_01 ~-1 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_flare_grunt_ash_01 ~1 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_flare_grunt_ash_01 ~3 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent might_flare_grunt_dross_01 ~5 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_flare_grunt_dross_01 ~7 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_flare_grunt_dross_01 ~-7 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent might_flare_grunt_pike_01 ~-5 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_flare_grunt_pike_01 ~-3 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_flare_grunt_pike_01 ~-1 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent might_flare_grunt_quill_01 ~1 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_flare_grunt_quill_01 ~3 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_flare_grunt_quill_01 ~5 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent might_flare_grunt_sable_01 ~7 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_flare_grunt_sable_01 ~-7 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_flare_grunt_sable_01 ~-5 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent might_flare_grunt_vex_01 ~-3 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_flare_grunt_vex_01 ~-1 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_flare_grunt_vex_01 ~1 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent might_lysandre_01 ~3 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_lysandre_01 ~5 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_lysandre_01 ~7 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent might_ophelia_crane_01 ~-7 ~ ~6 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_ophelia_crane_01 ~-5 ~ ~6 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_ophelia_crane_01 ~-3 ~ ~6 {Invulnerable:1b}
+rctmod trainer summon_persistent might_silas_rook_01 ~-1 ~ ~6 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_silas_rook_01 ~1 ~ ~6 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_silas_rook_01 ~3 ~ ~6 {Invulnerable:1b}

@@ -1,0 +1,29 @@
+# Generated from the NPC sheet and trainer-ids.json: first fight of each NPC in each series.
+# Positions are a placeholder grid around the place center until the final layouts exist.
+rctmod trainer summon_persistent might_brann_01 ~-7 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_brann_01 ~-5 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_brann_01 ~-3 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent might_daro_01 ~-1 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_daro_01 ~1 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent might_ekayon_01 ~3 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_ekayon_01 ~5 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_ekayon_01 ~7 ~ ~0 {Invulnerable:1b}
+rctmod trainer summon_persistent might_elder_pax_01 ~-7 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_elder_pax_01 ~-5 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent might_hesk_01 ~-3 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_hesk_01 ~-1 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent might_ilu_01 ~1 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_ilu_01 ~3 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent might_kitu_01 ~5 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_kitu_01 ~7 ~ ~2 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_kitu_01 ~-7 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent might_korrak_01 ~-5 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent might_neshi_01 ~-3 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_neshi_01 ~-1 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent might_pertinax_01 ~1 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_pertinax_01 ~3 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_pertinax_01 ~5 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent relic_sael_01 ~7 ~ ~4 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_tavi_01 ~-7 ~ ~6 {Invulnerable:1b}
+rctmod trainer summon_persistent might_ulda_01 ~-5 ~ ~6 {Invulnerable:1b}
+rctmod trainer summon_persistent spark_ulda_01 ~-3 ~ ~6 {Invulnerable:1b}
