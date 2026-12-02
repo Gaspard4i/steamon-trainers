@@ -4,6 +4,13 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.2] - 2026-12-02
+
+### Added
+
+- Functions `steamon_trainer:places/<place>` for Steamon Core generated places (spawn village, Spark laboratory, Relic museum, Might ship temple, Lanugo territory, Flare camp). They summon the first fight of each NPC as an invulnerable persistent trainer and skip one that is already present. Positions are a placeholder grid around the place center.
+- Function `steamon_trainer:set_rct_series`, run through `#steamon:team_chosen`, which sets the RCT series matching the chosen team.
+
 ## [2.0.1] - 2026-12-01
 
 ### Removed
