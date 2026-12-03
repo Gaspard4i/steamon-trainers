@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.3] - 2026-12-03
+
+### Changed
+
+- Place functions summon one NPC per trainer id, spread in a spiral scaled to the place footprint (`half_x`, `half_z`) at the interior level (`interior_y`). Requires Steamon Core 1.3.4-alpha or later.
+
+### Added
+
+- Skins for Crystal Isla and Richard Nuevo, and the resource pack manifest (`resourcepack/pack.mcmeta`).
+
 ## [2.0.2] - 2026-12-02
 
 ### Added
