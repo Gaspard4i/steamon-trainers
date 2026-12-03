@@ -4,6 +4,17 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.5] - 2026-12-03
+
+### Fixed
+
+- 2.0.4 made trainers stop spawning anywhere at all: `find_ground` moved the position down with
+  `execute positioned ... run function find_ground`, but that moved position only existed for the
+  duration of that nested call, so once it returned `summon_at_ground` was back at the original
+  column and the recursion's work never affected where the trainer got summoned. Merged ground search
+  and summon into one recursive function that summons with `run function` inside the same positioned
+  context it just descended into, instead of after a child function returns.
+
 ## [2.0.4] - 2026-12-03
 
 ### Fixed
