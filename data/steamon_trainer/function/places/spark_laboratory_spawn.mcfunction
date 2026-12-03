@@ -1,4 +1,6 @@
 # One instance per NPC. Offsets are a spiral scaled by 0.6 of the place half extents (#rx, #rz, set by the _at function), so trainers stay inside the footprint box.
+# Only spawn trainers that land on andesite: the lab's many stacked parts make interior_y unreliable per column, so this keeps them off the roofs.
+data modify storage steamon_trainer:tmp args.ground_block set value "minecraft:andesite"
 scoreboard players set #dx st_tmp 483
 scoreboard players operation #dx st_tmp *= #rx st_tmp
 scoreboard players operation #dx st_tmp /= #k st_tmp

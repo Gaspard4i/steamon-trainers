@@ -1,3 +1,4 @@
+data remove storage steamon_trainer:tmp args.ground_block
 execute store result score #rx st_tmp run data get storage steamoncore:last_placed half_x 0.6
 execute store result score #rz st_tmp run data get storage steamoncore:last_placed half_z 0.6
 $execute positioned $(x) $(interior_y) $(z) run function steamon_trainer:places/flare_camp_spawn

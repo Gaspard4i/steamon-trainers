@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.4] - 2026-12-03
+
+### Fixed
+
+- Trainers no longer spawn floating or on roofs. `summon_one` now moves to the offset column, then
+  searches down for the first solid floor (`find_ground`) before summoning, instead of trusting the
+  place's fixed `interior_y` for every offset. Spark laboratory's many stacked parts (some starting at
+  Y=24) made that the most visible case: trainers only spawn there when the floor found is andesite,
+  skipping the summon rather than placing them on a roof overhang.
+
 ## [2.0.3] - 2026-12-03
 
 ### Changed
