@@ -7,3 +7,6 @@
 execute unless data storage steamon_trainer:tmp args.dy run data modify storage steamon_trainer:tmp args.dy set value 0
 scoreboard players set #ground_tries st_tmp 48
 $execute unless entity @e[type=rctmod:trainer,nbt={TrainerId:"$(id)"}] positioned ~$(dx) ~$(dy) ~$(dz) run function steamon_trainer:places/summon_at_ground with storage steamon_trainer:tmp args
+# args lives in shared storage: drop the optional fields so the next NPC (or the next place) does not inherit them.
+data remove storage steamon_trainer:tmp args.dy
+data remove storage steamon_trainer:tmp args.ground_block
