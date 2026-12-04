@@ -4,7 +4,24 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [2.0.6] - 2026-12-04
+## [2.0.7] - 2026-12-04
+
+### Fixed
+
+- Spark laboratory's 8 trainers were filtered to only spawn on andesite, a workaround for the lab's
+  many stacked floors making a single interior height unreliable: a trainer whose spiral position
+  landed on a different floor's roof was silently skipped instead of placed. Replaced the filter
+  with 8 fixed points found inside the lab's real structure (one per stacked part, each with its own
+  starting height), so every trainer spawns on its intended floor without needing a material filter.
+- The spawn_village trainers' offsets were tuned for the village's old, larger footprint (with hand
+  drawn roads and trees). Recomputed for the new, smaller 9-house-only footprint from 2.0.6's
+  Steamon Core counterpart.
+
+### Changed
+
+- `summon_one` now takes an optional `$(dy)` offset (defaults to 0) to start the ground search from
+  a specific height, used by Spark laboratory's per-floor positions.
+
 
 ### Fixed
 

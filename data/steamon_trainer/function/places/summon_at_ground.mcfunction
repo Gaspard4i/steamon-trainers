@@ -1,7 +1,7 @@
 # Recursive: descends one block at a time from the current position until the block below is not
 # air, water or lava, then summons the trainer there, or gives up once #ground_tries runs out.
-# $(ground_block) is optional (spark_laboratory only, andesite): when the floor found does not match
-# it, the summon is skipped rather than placing the trainer on the wrong surface.
+# $(ground_block) is optional: when set and the floor found does not match it, the summon is
+# skipped rather than placing the trainer on the wrong surface.
 # The summon must happen with `run function` inside this same positioned context: a summon made after
 # a child function returns would use the position from before the descent, not the floor found here.
 scoreboard players remove #ground_tries st_tmp 1
