@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.6] - 2026-12-04
+
+### Fixed
+
+- The 6 spawn_village trainers (spark_a_z, captain_pell, king_of_the_wooloo, marlo, ranger_isa,
+  wanda) had offsets tuned for the old 3x4 grid village: once Steamon Core switched to the organic
+  layout, those ratios landed between houses or on a road instead of inside a building, so the
+  trainers were never visible. Recomputed each offset from the real centre of the house it is meant
+  to stand in, in the new manifest.
+
 ## [2.0.5] - 2026-12-03
 
 ### Fixed
