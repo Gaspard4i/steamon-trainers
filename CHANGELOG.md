@@ -4,6 +4,20 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [2.0.8] - 2026-12-10
+
+### Changed
+
+- Place functions use the NPC spots that Steamon Core marks in the structure (`spots` in `steamoncore:last_placed`, absolute positions of the feet) when the place has any, and keep the previous placement otherwise. Requires a Steamon Core version that exposes `spots` (1.4.7-beta).
+
+### Fixed
+
+- The optional `dy` and `ground_block` values no longer leak from one summon to the next.
+
+### Added
+
+- Custom skins for 53 characters in the resource pack (0.2.4), one file per trainer id, slim-arm skins converted to the classic arm model RCTMod renders.
+
 ## [2.0.7] - 2026-12-04
 
 ### Fixed
@@ -51,16 +65,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   place's fixed `interior_y` for every offset. Spark laboratory's many stacked parts (some starting at
   Y=24) made that the most visible case: trainers only spawn there when the floor found is andesite,
   skipping the summon rather than placing them on a roof overhang.
-
-## [Unreleased]
-
-### Changed
-
-- Place functions use the NPC spots that Steamon Core marks in the structure (`spots` in `steamoncore:last_placed`, absolute positions of the feet) when the place has any, and keep the previous placement otherwise. Requires a Steamon Core version that exposes `spots` (1.4.7-beta).
-
-### Fixed
-
-- The optional `dy` and `ground_block` values no longer leak from one summon to the next.
 
 ## [2.0.3] - 2026-12-03
 
