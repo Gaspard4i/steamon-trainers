@@ -1,0 +1,1 @@
+function steamon_trainer:places/lanugo_territory_at with storage steamoncore:last_placed

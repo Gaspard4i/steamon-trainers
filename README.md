@@ -2,14 +2,12 @@
 
 The trainers of the Steamon SMP, as a datapack for [Radical Cobblemon Trainers](https://modrinth.com/mod/rctmod).
 
-You arrive on Steamos through a rift and pick a side: **Spark**, the inventors, **Relic**, the treasure hunters, or **Might**, the warriors. The same story plays out in each version, from your first duel to the fight against Team Flare and the league of the three leaders, with rivals, the Lanugo and a few surprises on the way. The original **Steamon League** (8 Gym Leaders, the Elite Four and a Champion) is still included.
+You arrive on Steamos through a rift and pick a side: **Spark**, the inventors, **Relic**, the treasure hunters, or **Might**, the warriors. The same story plays out in each version, from your first duel to the fight against Team Flare and the league of the three leaders, with rivals, the Lanugo and a few surprises on the way.
 
 ## What it adds
 
 - Three story series, `steamos_spark`, `steamos_relic` and `steamos_might`, about 60 trainers each, chained step by step
-- The Steamon League series, `steamon`
 - Teams, dialogue, defeat advancements (`rctmod:trainers/defeat_<id>`) and custom trainer types for Team Flare and the Lanugo
-- Trainer skins for the league, loaded straight from the datapack
 
 ## Requirements
 

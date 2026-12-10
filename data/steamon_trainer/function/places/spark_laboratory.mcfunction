@@ -1,0 +1,1 @@
+function steamon_trainer:places/spark_laboratory_at with storage steamoncore:last_placed

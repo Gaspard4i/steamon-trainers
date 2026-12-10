@@ -1,0 +1,1 @@
+function steamon_trainer:places/relic_museum_at with storage steamoncore:last_placed

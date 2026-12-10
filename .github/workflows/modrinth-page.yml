@@ -34,7 +34,7 @@ jobs:
       - name: Update the description and the summary
         run: |
           jq -n --rawfile body publish/DESCRIPTION.md \
-            '{body: $body, description: "The trainers of the Steamon SMP for Radical Cobblemon Trainers: the Steamos story in three team versions (Spark, Relic, Might) and the Steamon League."}' > page.json
+            '{body: $body, description: "The trainers of the Steamon SMP for Radical Cobblemon Trainers: the Steamos story in three team versions (Spark, Relic, Might)."}' > page.json
           curl --fail-with-body -X PATCH "https://api.modrinth.com/v2/project/$MODRINTH_PROJECT_ID" \
             -H "Authorization: $MODRINTH_TOKEN" -H "User-Agent: $USER_AGENT" \
             -H "Content-Type: application/json" --data @page.json
