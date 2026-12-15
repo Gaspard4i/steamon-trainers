@@ -6,7 +6,7 @@
   },
   "display": {
     "announce_to_chat": false,
-    "background": "rctmod:textures/gui/advancements/backgrounds/rctmod.png",
+    "background": "steamon_trainer:textures/gui/advancements/backgrounds/steamon.png",
     "description": {
       "text": "Every trainer you have beaten across Steamon."
     },
