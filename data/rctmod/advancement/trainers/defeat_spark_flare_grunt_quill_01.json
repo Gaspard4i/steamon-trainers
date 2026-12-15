@@ -1,4 +1,5 @@
 {
+  "parent": "steamon_trainer:root",
   "criteria": {
     "defeat_spark_flare_grunt_quill_01": {
       "trigger": "rctmod:defeat_count",

@@ -1,4 +1,5 @@
 {
+  "parent": "steamon_trainer:root",
   "criteria": {
     "defeat_might_mira_okoye_05": {
       "trigger": "rctmod:defeat_count",

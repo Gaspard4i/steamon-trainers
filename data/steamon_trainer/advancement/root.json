@@ -1,0 +1,28 @@
+{
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "rctmod:textures/gui/advancements/backgrounds/rctmod.png",
+    "description": {
+      "text": "Every trainer you have beaten across Steamon."
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "rctmod:trainer_card"
+    },
+    "show_toast": false,
+    "title": {
+      "text": "Steamon Trainers"
+    }
+  },
+  "requirements": [
+    [
+      "tick"
+    ]
+  ]
+}

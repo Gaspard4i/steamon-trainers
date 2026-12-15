@@ -4,6 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Fixed
+
+- The 184 trainer defeat advancements were each their own root, so the advancement screen showed one tab per trainer with a broken icon. They are now children of a single `steamon_trainer:root` tab (Steamon Trainers, trainer card icon). Ids and criteria are unchanged, they stay hidden until earned.
+
 ## [2.0.8] - 2026-12-10
 
 ### Changed

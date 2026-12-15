@@ -1,4 +1,5 @@
 {
+  "parent": "steamon_trainer:root",
   "criteria": {
     "defeat_relic_marlo_02": {
       "trigger": "rctmod:defeat_count",
